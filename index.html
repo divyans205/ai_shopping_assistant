@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Shopping Assistant</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <section class="hero">
+      <h1>🤖 AI Shopping Assistant</h1>
+      <p>Get simple, personalized product recommendations based on your needs and budget.</p>
+    </section>
+
+    <section class="card">
+      <label>What are you looking for?</label>
+      <input id="product" placeholder="e.g. laptop, headphones, smartphone">
+
+      <label>Your budget (₹)</label>
+      <input id="budget" type="number" placeholder="e.g. 50000">
+
+      <label>What matters most?</label>
+      <select id="priority">
+        <option value="performance">Performance</option>
+        <option value="value">Value for money</option>
+        <option value="battery">Battery life</option>
+        <option value="camera">Camera</option>
+      </select>
+
+      <button onclick="recommend()">Get AI Recommendation</button>
+    </section>
+
+    <section id="result" class="card result hidden"></section>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
